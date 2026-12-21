@@ -1,0 +1,26 @@
+________________________________________________
+
+              * XENOS - BETA 1 *
+________________________________________________
+made by cha0s, pip, redux:  12/19/26
+
+On an alien planet far from Earth, two teams
+battle over a deserted outpost overrun by Xen...
+
+Attack and defend - Teamswitch
+
+Objective: 
+Blue team starts as the attacker.  Red team 
+starts as the defender. The attacking
+team starts in zone one and must gain 
+control of the map by capturing the 
+Command Points 1, 2 and 3 sequentially.
+
+The defending team holds each command point
+long as they can. Once the attackers succeed,
+teams swap, and play begins again.
+
+Scoring:
+Attacking team - 20 points per Command Point
+captured.
+Defending team - 1 point every 10 seconds
