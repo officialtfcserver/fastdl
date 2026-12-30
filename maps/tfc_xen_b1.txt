@@ -1,0 +1,27 @@
+________________________________________________
+
+              * TFC_XEN - BETA 1 *
+________________________________________________
+made redux:  12/27/26
+
+On an alien planet far from Earth, two teams
+battle over what used to be tfc_orange, now overrun by Xen...
+
+Capture the Flag
+
+Objective:
+Go to the enemy base and go to the back pedestal.  
+Take the flag back to your base to capture.
+Your team receives 10 points for each capture.
+The player who captures receives 10 points.
+
+Other Notes: 
+Flag carriers drop the flag when they die.
+Dropped flags return to the flag room after 60 seconds.
+
+Flag capture rewards full health, armor, and 2/1 grenade restock.
+
+-
+This map is made for the TFC Legacy build (Pre 25th anniversary)
+_________________________________________________
+Original map design by Cybermax based on dod_orange by c-ton.
